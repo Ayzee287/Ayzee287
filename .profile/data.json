@@ -1,5 +1,5 @@
 {
- "key": "d907d395",
+ "key": "6fff4649",
  "stars": 6,
  "contributions": 455,
  "repos": 8,
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   54393
+   50332
   ]
  ],
  "days": [
@@ -258,7 +258,7 @@
    "text": "Profile README",
    "fork": false,
    "stars": 0,
-   "language": "Python",
+   "language": null,
    "topics": []
   },
   {
