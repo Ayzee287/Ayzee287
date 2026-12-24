@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "login": "Ayzee287",
+  "seed": "#C8962E",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": ["hero", "stack", "projects", "about", "stats", "wave", "buttons", "socials", "streak"],
+  "hidden": ["socials", "streak"],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "I build Windows tools, websites and a quieter Linux desktop.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      { "icon": "location_on", "label": "France" },
+      { "icon": "code", "label": "C# · TypeScript · Python" }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      { "icon": "desktop_windows", "label": "Windows software in C# and WPF" },
+      { "icon": "language", "label": "Bilingual websites in Next.js and TypeScript" },
+      { "icon": "palette", "label": "Monochrome theming for KDE Plasma" },
+      { "icon": "translate", "label": "English · Русский · Français" }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          { "icon": "brand:dotnet", "label": "C#" },
+          { "icon": "brand:typescript", "label": "TypeScript" },
+          { "icon": "brand:python", "label": "Python" },
+          { "icon": "brand:gnubash", "label": "Shell" }
+        ]
+      },
+      {
+        "title": "Interfaces",
+        "items": [
+          { "icon": "desktop_windows", "label": "WPF" },
+          { "icon": "brand:nextdotjs", "label": "Next.js" },
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:tailwindcss", "label": "Tailwind CSS" },
+          { "icon": "brand:kdeplasma", "label": "KDE Plasma" }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          { "icon": "brand:git", "label": "Git" },
+          { "icon": "brand:githubactions", "label": "GitHub Actions" },
+          { "icon": "brand:cloudflare", "label": "Cloudflare" },
+          { "icon": "brand:vercel", "label": "Vercel" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": ["Mesura", "umbra-plasma", "knu-chemistry-site", "adamenko-photography-site", "knu-physical-chemistry-site", "ai-studio-infra"],
+    "overrides": {
+      "Mesura": { "text": "Sets up and tunes Windows 10/11. Every change is previewed first and can be undone.", "icon": "speed" },
+      "umbra-plasma": { "text": "A restrained monochrome layer for KDE Plasma 6, with full backup and rollback.", "icon": "contrast" },
+      "knu-chemistry-site": { "text": "Bilingual website for the Faculty of Chemistry, Kyiv's Shevchenko University.", "icon": "science" },
+      "adamenko-photography-site": { "text": "Dark, editorial portfolio for a photographer based in Lyon, France.", "icon": "photo_camera" },
+      "knu-physical-chemistry-site": { "text": "Bilingual website for the university's Department of Physical Chemistry.", "icon": "experiment" },
+      "ai-studio-infra": { "text": "Reproducible Claude Code environment: MCP servers, plugins and skills.", "icon": "terminal" }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions / year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 3 weeks",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my public repositories",
+    "showLanguages": true
+  },
+  "streak": { "title": "Streak", "current": "Current streak", "longest": "Longest this year", "days": "days" },
+  "socials": { "items": [], "variant": "icon", "fill": "tonal", "card": true },
+  "buttons": {
+    "items": [
+      { "icon": "photo_camera", "label": "Photography site", "url": "https://adamenko-photography.com", "style": "tonal" },
+      { "icon": "science", "label": "Chemistry site", "url": "https://knu-chemistry-site.vercel.app", "style": "tonal" },
+      { "icon": "book_2", "label": "All repositories", "url": "", "style": "filled" }
+    ]
+  }
+}

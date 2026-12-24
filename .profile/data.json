@@ -1,0 +1,285 @@
+{
+ "key": "71271875",
+ "stars": 6,
+ "contributions": 454,
+ "repos": 8,
+ "followers": 2,
+ "languages": [
+  [
+   "C#",
+   5268278
+  ],
+  [
+   "TypeScript",
+   1196423
+  ],
+  [
+   "HTML",
+   386235
+  ],
+  [
+   "CSS",
+   139768
+  ],
+  [
+   "JavaScript",
+   96607
+  ],
+  [
+   "Python",
+   54393
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 6
+ },
+ "pins": [
+  {
+   "name": "adamenko-photography-site",
+   "url": "https://github.com/Ayzee287/adamenko-photography-site",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ai-studio-infra",
+   "url": "https://github.com/Ayzee287/ai-studio-infra",
+   "text": "Reproducible Claude Code environment: MCP servers, plugins, skills, and the capability routing that decides when each is used.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "knu-physical-chemistry-site",
+   "url": "https://github.com/Ayzee287/knu-physical-chemistry-site",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Mesura",
+   "url": "https://github.com/Ayzee287/Mesura",
+   "text": "Set up and tune Windows 10/11: reviewed settings with preview and undo, apps, app configs, NVIDIA driver profile. English and Russian. MIT.",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
+   "topics": [
+    "dotnet",
+    "nvidia",
+    "optimization",
+    "privacy",
+    "tweaks",
+    "windows",
+    "windows-10",
+    "windows-11",
+    "wpf"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Mesura",
+   "url": "https://github.com/Ayzee287/Mesura",
+   "text": "Set up and tune Windows 10/11: reviewed settings with preview and undo, apps, app configs, NVIDIA driver profile. English and Russian. MIT.",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
+   "topics": [
+    "dotnet",
+    "nvidia",
+    "optimization",
+    "privacy",
+    "tweaks",
+    "windows",
+    "windows-10",
+    "windows-11",
+    "wpf"
+   ]
+  },
+  {
+   "name": "ai-studio-infra",
+   "url": "https://github.com/Ayzee287/ai-studio-infra",
+   "text": "Reproducible Claude Code environment: MCP servers, plugins, skills, and the capability routing that decides when each is used.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "adamenko-photography-site",
+   "url": "https://github.com/Ayzee287/adamenko-photography-site",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "knu-physical-chemistry-site",
+   "url": "https://github.com/Ayzee287/knu-physical-chemistry-site",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "knu-chemistry-site",
+   "url": "https://github.com/Ayzee287/knu-chemistry-site",
+   "text": "Modern chemistry education platform built with Next.js and Tailwind CSS.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "HarryPotterProject",
+   "url": "https://github.com/Ayzee287/HarryPotterProject",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Ayzee287",
+   "url": "https://github.com/Ayzee287/Ayzee287",
+   "text": "Profile README",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "umbra-plasma",
+   "url": "https://github.com/Ayzee287/umbra-plasma",
+   "text": "A restrained monochrome layer for KDE Plasma 6 — neutral interaction states, generated Plasma style, full backup and rollback.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "dotfiles",
+    "kde",
+    "kde-plasma",
+    "kwin",
+    "linux-desktop",
+    "monochrome",
+    "plasma",
+    "plasma6",
+    "ricing",
+    "shell-script"
+   ]
+  }
+ ]
+}
